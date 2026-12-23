@@ -4,7 +4,7 @@ title: "About"
 
 ### Who I am
 
-I'm Kristianto Karim, most people call me Kris. I'm a Senior Backend Engineer based in Jakarta, Indonesia. I build backend systems, mostly the kind where things need to be fast, correct, and not confusing to the next person who has to touch it.
+I'm Kristianto Karim, most people call me Kris. I'm a Staff Backend Engineer based in Jakarta, Indonesia. I build backend systems, mostly the kind where things need to be fast, correct, and not confusing to the next person who has to touch it.
 
 ### What I've worked on
 
@@ -22,4 +22,4 @@ I like building small tools for myself, like an OCR-based expense tracker, a por
 
 ### Get in touch
 
-[Email](mailto:kristiantokarim@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kristiantokarim) · [GitHub](https://github.com/kristiantokarim)
+[Email](mailto:kristiantokarim@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kristiantokarim) · [GitHub](https://github.com/kristiantokarim) · [X](https://x.com/KarimKristianto)
