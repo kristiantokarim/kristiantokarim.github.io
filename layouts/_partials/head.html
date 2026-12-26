@@ -1,0 +1,32 @@
+{{- /* Overrides themes/not-much/layouts/_partials/head.html to add SEO tags. */ -}}
+{{- $title := printf "%s | %s" .Title site.Title -}}
+{{- if .IsHome }}{{ $title = site.Title }}{{ end -}}
+{{- $desc := "" -}}
+{{- if .IsHome }}{{ $desc = site.Params.description }}
+{{- else }}
+{{- $desc = or .Params.description .Params.summary -}}
+{{- if and (not $desc) .IsPage }}{{ $desc = .Summary | plainify | truncate 160 }}{{ end -}}
+{{- if not $desc }}{{ $desc = site.Params.description }}{{ end -}}
+{{- end -}}
+{{- $desc = $desc | plainify | htmlUnescape | chomp -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ site.Params.author.name }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}
+{{- with site.Params.bingSiteVerification }}
+<meta name="msvalidate.01" content="{{ . }}">
+{{- end }}
+<link rel="shortcut icon" type="image/png" href="{{ absURL "favicon.ico" }}" />
+{{- with site.Home.OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{- end }}
+{{ partial "opengraph.html" . }}
+{{ partial "twitter_cards.html" . }}
+{{ partial "seo/jsonld.html" (dict "page" . "desc" $desc) }}
+{{ partialCached "head/css.html" . }}
+{{ partialCached "head/js.html" . }}

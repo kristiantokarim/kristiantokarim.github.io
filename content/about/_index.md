@@ -1,5 +1,6 @@
 ---
 title: "About"
+description: "About Kristianto Karim, a Staff Backend Engineer in Jakarta. Previously Traveloka, Amazon Japan, and Sembly; now working on trading infrastructure at Stockbit."
 ---
 
 ### Who I am

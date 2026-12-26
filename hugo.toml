@@ -3,6 +3,10 @@ theme = "not-much"
 languageCode = "en-us"
 baseURL = "https://kristiantokarim.github.io/"
 copyright = "© 2025 Kristianto Karim"
+enableRobotsTXT = true
+
+[sitemap]
+  changeFreq = "weekly"
 
 [markup]
   [markup.highlight]
@@ -12,10 +16,21 @@ copyright = "© 2025 Kristianto Karim"
       unsafe = true
 
 [params]
+description = "Kristianto Karim (Kris) is a Staff Backend Engineer in Jakarta writing about distributed systems, databases, performance, and the tradeoffs behind building reliable software."
+# Paste the verification codes here once you have them (just the content="..." value).
+googleSiteVerification = ""
+bingSiteVerification = ""
 theme = "auto"
 palette = "eink"
 showThemeNotice = false
 showPostsSummary = true
+
+[params.author]
+name = "Kristianto Karim"
+jobTitle = "Staff Backend Engineer"
+sameAs = ["https://github.com/kristiantokarim", "https://www.linkedin.com/in/kristiantokarim", "https://x.com/KarimKristianto"]
+[params.social]
+twitter = "KarimKristianto"
 
 [menu]
   [[menu.main]]
